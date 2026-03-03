@@ -1,15 +1,21 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36915.13 d17.14
+VisualStudioVersion = 17.14.36915.13
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SurveySystem.Domain", "SurveySystem.Domain\SurveySystem.Domain.csproj", "{4354C240-1848-4216-8BD2-5BE2A984D771}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SurveySystem.Application", "SurveySystem.Application\SurveySystem.Application.csproj", "{D6C95626-189F-49AE-BA1A-48E0454822FC}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SurveySystem.Infrastructure", "SurveySystem.Infrastructure\SurveySystem.Infrastructure.csproj", "{D25B1D76-BFF0-42D6-A58F-79CE60508AD9}"
+	ProjectSection(ProjectDependencies) = postProject
+		{4354C240-1848-4216-8BD2-5BE2A984D771} = {4354C240-1848-4216-8BD2-5BE2A984D771}
+	EndProjectSection
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SurveySystem.API", "SurveySystem.API\SurveySystem.API.csproj", "{997A5057-9DB1-4761-BB41-9E8373BA4ABD}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SurveySystem.API", "SurveySystem.API\SurveySystem.API.csproj", "{60631922-0282-4BB1-82A7-7B7D41C21FE8}"
+	ProjectSection(ProjectDependencies) = postProject
+		{D6C95626-189F-49AE-BA1A-48E0454822FC} = {D6C95626-189F-49AE-BA1A-48E0454822FC}
+	EndProjectSection
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -29,10 +35,10 @@ Global
 		{D25B1D76-BFF0-42D6-A58F-79CE60508AD9}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D25B1D76-BFF0-42D6-A58F-79CE60508AD9}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D25B1D76-BFF0-42D6-A58F-79CE60508AD9}.Release|Any CPU.Build.0 = Release|Any CPU
-		{997A5057-9DB1-4761-BB41-9E8373BA4ABD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{997A5057-9DB1-4761-BB41-9E8373BA4ABD}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{997A5057-9DB1-4761-BB41-9E8373BA4ABD}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{997A5057-9DB1-4761-BB41-9E8373BA4ABD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{60631922-0282-4BB1-82A7-7B7D41C21FE8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{60631922-0282-4BB1-82A7-7B7D41C21FE8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{60631922-0282-4BB1-82A7-7B7D41C21FE8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{60631922-0282-4BB1-82A7-7B7D41C21FE8}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
